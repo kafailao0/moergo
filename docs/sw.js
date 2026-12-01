@@ -1,4 +1,4 @@
-const CACHE_NAME = 'moergo-layout-4a394052';
+const CACHE_NAME = 'moergo-layout-20e607cf';
 const ASSETS = [
   './',
   './index.html',
